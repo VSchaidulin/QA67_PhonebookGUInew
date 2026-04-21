@@ -1,5 +1,4 @@
 .gradle
-build/
 /gradle/
 
 ### IntelliJ IDEA ###
@@ -16,7 +15,3 @@ gradlew.bat
 
 *.log
 *.png
-
-
-### Mac OS ###
-.DS_Store
